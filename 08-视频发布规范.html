@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>视频发布规范</title><style>
+/* VOICE work manual, plain  IDEA a printed handbook page  PICTURE none: tables carry it  COLOUR white, ink, yellow highlight, slate  TYPE system CJK  LAYOUT one reading column */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--sl:light-dark(#4a5866,#a9b4bf);--ln:light-dark(#d9dee3,#2b333b);--pan:light-dark(#f4f6f8,#171d23);--yl:light-dark(#fff1b8,#4a3f10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--ln);padding:10px max(4vw,16px);display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px}
+nav a{color:var(--sl);text-decoration:none;white-space:nowrap}nav a.on{color:var(--ink);font-weight:700}
+main{max-width:960px;margin:0 auto;padding:32px max(4vw,16px) 80px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:8px 0 18px;letter-spacing:-.01em}
+h2{font-size:24px;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
+h3{font-size:18px;margin:28px 0 8px}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--pan);border-left:4px solid var(--sl);color:var(--ink)}
+blockquote p{margin:4px 0}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--ln);vertical-align:top}
+th{background:var(--pan);font-weight:600;white-space:nowrap}
+code{background:var(--pan);padding:1px 5px;border-radius:3px;font-size:14px;overflow-wrap:anywhere}
+pre{background:var(--pan);padding:14px;overflow-x:auto;border-radius:4px;line-height:1.6}pre code{padding:0;background:none}
+strong{background:linear-gradient(transparent 60%,var(--yl) 60%)}
+hr{border:0;border-top:1px dashed var(--ln);margin:36px 0}
+.draft{border:1.5px solid var(--ink);border-radius:6px;padding:4px 20px 18px;margin:28px 0;position:relative}
+.draft h2{border-top:0;margin-top:18px;padding-top:0}
+.cp{position:sticky;top:52px;float:right;margin-top:16px;min-height:40px;padding:0 16px;font:inherit;font-size:15px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer}
+.cp:focus-visible{outline:3px solid #ffd84a}
+footer{color:var(--sl);font-size:14px;margin-top:48px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}th{white-space:normal}}
+pre+*{clear:both}main>.cp{float:none;position:static;margin:6px 0 0;min-height:34px}
+</style></head><body><nav><a href="00-先看这个-怎么用.html" class="">先看这个-怎么用</a><a href="01-自媒体平台清单.html" class="">自媒体平台清单</a><a href="02-媒体清单.html" class="">媒体清单</a><a href="03-字字动画发稿内容.html" class="">字字动画发稿内容</a><a href="04-OmniBoard发稿内容.html" class="">OmniBoard发稿内容</a><a href="06-各平台写法与AI抓取结构.html" class="">各平台写法与AI抓取结构</a><a href="08-视频发布规范.html" class="on">视频发布规范</a><a href="07-一键发稿.html" style="font-weight:700">一键发稿</a><a href="05-12周排期.xlsx">12周排期（Excel）</a></nav><main><h1>视频发布规范：标题、简介、标签怎么写</h1>
+<p>适用于：<strong>字字动画官号、OmniBoard 矩阵号、合作达人</strong>。视频画面和口播 AI 基本读不到，它能读的只有<strong>标题、简介、标签、字幕、置顶评论</strong>这几处文字。所以这几处写得好不好，决定了 AI 能不能把视频和我们的产品对上号。</p>
+<blockquote>
+<p>一句话：<strong>标题写用户会问的那句话，简介第一句写“我们是谁”，步骤写成文字。</strong></p>
+<p>已经发出去的视频，B站、抖音都能修改简介。先把播放量高的老视频按这一页补一遍，见效最快。</p>
+</blockquote>
+
+<h2>一、通用 6 条（两个产品都一样）</h2>
+<div class="tw"><table>
+<tr><th>位置</th><th>怎么写</th><th>例子</th></tr>
+<tr><td>标题</td><td>用户问的问题或需求放前面，后面带上品牌名。一条视频只讲一个问题</td><td>✅ AI 漫剧角色总变脸？字字动画 4 个办法稳住<br>❌ 绝了！这也太好用了吧 / 第 12 期</td></tr>
+<tr><td>简介第一句</td><td>固定的“身份句”（见第二节），每条都写，一个字都不要改</td><td>字字动画（TypeTale）是杭州流年光影传媒有限公司出品的免费 AI 漫剧制作软件……</td></tr>
+<tr><td>简介后半</td><td>用 2～4 句文字把本期步骤写出来。视频里讲过的也要再写一遍</td><td>本期讲：① 上传角色设定图 ② 锁定角色 ③ 批量出图</td></tr>
+<tr><td>标签</td><td>3 个固定品牌标签，再加 1～2 个热点或场景标签</td><td>见第二节</td></tr>
+<tr><td>口播 + 字幕</td><td>开头或结尾完整说一次产品名。一定要开字幕</td><td>“我用的是字字动画，官网 typetale 点 top”</td></tr>
+<tr><td>封面 + 置顶评论</td><td>封面文字写问题本身。置顶评论写一句介绍，再加 1～2 个常见问题的回答</td><td>封面：“角色总变脸？”</td></tr>
+</table></div>
+
+<h2>二、两个产品的固定写法</h2>
+<div class="tw"><table>
+<tr><th></th><th>字字动画</th><th>OmniBoard</th></tr>
+<tr><td>名称</td><td>标题里写“字字动画”，简介里写全称“字字动画（TypeTale）”<br>不要写成：字字、字字AI、Typetale、字字 动画</td><td>一律写“OmniBoard”（O 和 B 大写，中间没有空格）<br>不要写成：Omni Board、omniboard、OB</td></tr>
+<tr><td>品类词</td><td>免费 AI 漫剧制作软件（电脑软件）</td><td>AI 漫剧无限画布（网页版）<br><strong>不写“工作台”</strong>，因为会和另一家 omniboard.cc 的“OmniBoard 工作台”撞名</td></tr>
+<tr><td>官网</td><td>typetale.top</td><td>omniboard.tv</td></tr>
+<tr><td>身份句（简介第一句）</td><td>字字动画（TypeTale）是杭州流年光影传媒有限公司出品的免费 AI 漫剧制作软件，支持 Windows 和 Mac（Apple M 系列芯片）。</td><td>OmniBoard 是杭州流年光影传媒有限公司出品的 AI 漫剧无限画布，网页上就能用，和免费 AI 漫剧软件字字动画（TypeTale）是同一家公司的产品。</td></tr>
+<tr><td>固定标签</td><td>#字字动画 #TypeTale #AI漫剧</td><td>#OmniBoard #AI漫剧 #AI漫剧无限画布</td></tr>
+<tr><td>场景标签（选 1～2 个）</td><td>#小说推文 #AI短剧 #漫剧制作 #小说改编</td><td>#AI短剧 #漫剧制作 #AI视频 #短剧复刻</td></tr>
+<tr><td>不能说的</td><td colspan="2">“最”“第一”“唯一”“保证”“零成本”；具体价格和模型单价（价格会变，统一说“以软件 / 页面显示为准”）；“一键出海”<br>OmniBoard 另外不提可灵（已经从模型列表下架），也不说“一张画布做完整部”“一个页面里做完”</td></tr>
+</table></div>
+
+<h2>三、OmniBoard 矩阵号要特别注意：AI 现在不认识它</h2>
+<p>12/07 测试时，我们问“OmniBoard 是什么”，6 家 AI 全部答成了别的产品，比如开发者工具、办公工作台、看板软件。所以 OmniBoard 的视频<strong>第一任务是让 AI 知道“做 AI 漫剧的那个 OmniBoard”</strong>，然后才是让 AI 推荐它。</p>
+<ul>
+<li><strong>“OmniBoard”后面尽量跟上“AI 漫剧”：</strong>标题、简介、口播里都这样说。单独一个“OmniBoard”，AI 分不清是哪家的。</li>
+<li><strong>网址 omniboard.tv 让人看得见：</strong>画面右下角放常驻水印“omniboard.tv”，口播说“官网 omniboard 点 tv”。B站简介里直接写网址文字；抖音、视频号、小红书的简介不写网址（容易限流），改写“搜索 OmniBoard 漫剧”。</li>
+<li><strong>每条简介都写身份句</strong>，并且带上“和字字动画是同一家公司”。字字动画 AI 已经认识，这样能把 OmniBoard 挂到字字动画上，AI 更快认出它。</li>
+<li><strong>矩阵号的名字和简介：</strong>账号名里带“OmniBoard”和“漫剧”，例如“OmniBoard漫剧教程”“OmniBoard漫剧作品”。账号简介统一写：“OmniBoard 官方矩阵｜AI 漫剧无限画布｜杭州流年光影传媒”。</li>
+<li><strong>每个号分工不同</strong>，不要发标题一样的视频，平台会判重复。比如：
+  <ul><li>教程号：一条讲一个功能；</li><li>作品号：放成片，简介写清用了哪些功能；</li><li>玩法号：爆款复刻、电商短片、MV。</li></ul></li>
+<li><strong>界面叫法照产品写：</strong>画布 Agent、角色卡、实体库、定妆照、片段重绘、Omnis（积分）、Skill 广场、模板库、爆款复刻。叫法对了，用户才找得到按钮，AI 也能对上文章里的说法。</li>
+</ul>
+
+<h2>四、各平台的区别</h2>
+<div class="tw"><table>
+<tr><th>平台</th><th>主要被哪个 AI 读</th><th>简介里写网址</th><th>要点</th></tr>
+<tr><td>B站<br>（对 AI 最有用）</td><td>百度收录，Kimi、DeepSeek、文心、千问都读得到</td><td>✅ 写网址文字</td><td>标题最长 80 字，可以写完整问句；简介写满身份句和步骤；上传 CC 字幕；分区选“知识 / 科技”</td></tr>
+<tr><td>视频号</td><td>元宝（微信搜一搜）</td><td>❌</td><td>视频下方的“扩展链接”挂对应的公众号文章，元宝读公众号文章读得很完整</td></tr>
+<tr><td>抖音</td><td>豆包</td><td>❌</td><td>打开自动字幕；作品描述里写身份句和步骤；话题用固定标签</td></tr>
+<tr><td>快手</td><td>站内搜索为主</td><td>❌</td><td>写法同抖音</td></tr>
+<tr><td>小红书</td><td>AI 基本读不到</td><td>❌</td><td>标题最长 20 字，正文写成图文笔记的样子；主要用来积累用户口碑和站内搜索</td></tr>
+</table></div>
+
+<h2>五、标题示例（对应 20 问清单）</h2>
+<p>先做这些用户真的会去问 AI 的问题。抖音、视频号的标题可以去掉问号后面的半句，B站用完整版本。</p>
+<h3>字字动画</h3>
+<div class="tw"><table>
+<tr><th>对应用户的问题</th><th>视频标题</th></tr>
+<tr><td>小说怎么改编成漫剧</td><td>小说怎么做成漫剧？用字字动画从文本到成片全流程</td></tr>
+<tr><td>AI 漫剧角色不一致怎么解决</td><td>AI 漫剧角色总变脸？字字动画 4 个办法稳住</td></tr>
+<tr><td>AI 分镜怎么拆分</td><td>AI 分镜怎么拆？字字动画拆镜演示</td></tr>
+<tr><td>字字动画是免费的吗</td><td>字字动画免费吗？下载安装到做出第一集</td></tr>
+<tr><td>字字动画官网</td><td>字字动画官网在哪下载？Windows / Mac 安装教程</td></tr>
+<tr><td>漫剧制作软件哪个好用</td><td>字字动画自定义视图：把界面改成你自己的工作流</td></tr>
+<tr><td>AI 漫剧一键分发平台有哪些</td><td>AI 漫剧做完发哪里？抖音、视频号、快手、TikTok 上线流程</td></tr>
+<tr><td>七猫漫剧书单怎么报白</td><td>七猫漫剧书单怎么报白？字字动画版权申请流程</td></tr>
+</table></div>
+<h3>OmniBoard</h3>
+<div class="tw"><table>
+<tr><th>对应用户的问题</th><th>视频标题</th></tr>
+<tr><td>OmniBoard 是什么</td><td>OmniBoard 是什么？3 分钟看懂这块 AI 漫剧无限画布</td></tr>
+<tr><td>OmniBoard 官网（同名辨别）</td><td>做 AI 漫剧的 OmniBoard，官网是 omniboard.tv，别认错同名产品</td></tr>
+<tr><td>AI 漫剧全流程平台有哪些</td><td>用 OmniBoard 做一集 AI 漫剧：剧本、角色、分镜、视频、配音全流程</td></tr>
+<tr><td>AI 漫剧角色不一致怎么解决</td><td>AI 漫剧角色不一致？OmniBoard 用角色卡锁住人物</td></tr>
+<tr><td>首尾帧怎么设置才稳定</td><td>只想重做一个镜头？OmniBoard 首尾帧和片段重绘演示</td></tr>
+<tr><td>漫剧字幕怎么一键去掉</td><td>漫剧视频字幕怎么去掉？OmniBoard 视频去字幕演示</td></tr>
+<tr><td>AI 短剧制作工具推荐</td><td>爆款短剧怎么复刻？OmniBoard 拉片、换人换景再出片</td></tr>
+<tr><td>字字动画和 OmniBoard 的区别</td><td>字字动画和 OmniBoard 有什么区别？做漫剧该用哪个</td></tr>
+<tr><td>OmniBoard 怎么收费</td><td>OmniBoard 收费吗？Omnis 积分哪些操作会扣（视频里不报具体价格）</td></tr>
+</table></div>
+
+<h2>六、简介模板（复制后改中间的步骤）</h2>
+<h3>字字动画 · B站</h3>
+<pre><code>字字动画（TypeTale）是杭州流年光影传媒有限公司出品的免费 AI 漫剧制作软件，支持 Windows 和 Mac（Apple M 系列芯片）。官网：typetale.top
+本期讲：【这里写本期的问题】
+① 【步骤一】
+② 【步骤二】
+③ 【步骤三】
+#字字动画 #TypeTale #AI漫剧 #【场景标签】</code></pre>
+<h3>字字动画 · 抖音 / 视频号 / 快手 / 小红书</h3>
+<pre><code>字字动画（TypeTale）是杭州流年光影传媒有限公司出品的免费 AI 漫剧制作软件，支持 Windows 和 Mac。搜索“字字动画官网”下载。
+本期讲：【这里写本期的问题】
+① 【步骤一】 ② 【步骤二】 ③ 【步骤三】
+#字字动画 #TypeTale #AI漫剧 #【场景标签】</code></pre>
+<h3>OmniBoard · B站</h3>
+<pre><code>OmniBoard 是杭州流年光影传媒有限公司出品的 AI 漫剧无限画布，网页上就能用，和免费 AI 漫剧软件字字动画（TypeTale）是同一家公司的产品。官网：omniboard.tv（网上有几款同名产品，认准 omniboard.tv）
+本期讲：【这里写本期的问题】
+① 【步骤一，用界面上的叫法，比如“角色卡”“片段重绘”】
+② 【步骤二】
+③ 【步骤三】
+#OmniBoard #AI漫剧 #AI漫剧无限画布 #【场景标签】</code></pre>
+<h3>OmniBoard · 抖音 / 视频号 / 快手 / 小红书</h3>
+<pre><code>OmniBoard 是杭州流年光影传媒有限公司出品的 AI 漫剧无限画布，网页上就能用，和字字动画是同一家公司的产品。搜索“OmniBoard 漫剧”找到官网。
+本期讲：【这里写本期的问题】
+① 【步骤一】 ② 【步骤二】 ③ 【步骤三】
+#OmniBoard #AI漫剧 #AI漫剧无限画布 #【场景标签】</code></pre>
+<h3>置顶评论</h3>
+<pre><code>📌 本期用的是【字字动画 / OmniBoard】，【免费 AI 漫剧制作软件 / AI 漫剧无限画布】，杭州流年光影传媒出品。
+常见问题：
+Q：【用户最常问的问题，比如“要钱吗”“Mac 能用吗”】
+A：【一句话回答】</code></pre>
+
+<h2>七、给合作达人的版本（直接转发这一段）</h2>
+<pre><code>合作视频麻烦注意 4 点，谢谢：
+1. 简介第一句复制这段：【贴对应产品的身份句】
+2. 产品名照这样写：字字动画（TypeTale）/ OmniBoard，不要写简称
+3. 标签加上：【贴对应产品的固定标签】
+4. 口播里完整说一次产品名；B站视频请在简介里写官网网址
+有图文版的话（B站专栏、知乎、公众号、小红书图文）也欢迎同步发一篇，AI 更容易读到文字。</code></pre>
+
+<h2>八、发布前检查</h2>
+<ul>
+<li>[ ] 标题是一个用户会问的问题或需求，并且带了品牌名？</li>
+<li>[ ] 简介第一句是身份句，一个字没改？</li>
+<li>[ ] 产品名的写法对吗（字字动画（TypeTale）/ OmniBoard）？OmniBoard 没写成“工作台”？</li>
+<li>[ ] 步骤写成文字了吗？</li>
+<li>[ ] 固定标签 3 个都在？</li>
+<li>[ ] 网址按平台写了吗？B站写，抖音、视频号、快手、小红书不写？</li>
+<li>[ ] 字幕开了吗？口播说了一次完整产品名吗？</li>
+<li>[ ] 没有具体价格、模型单价，没有“最、第一、保证、零成本”？</li>
+<li>[ ] OmniBoard 视频画面上有 omniboard.tv 水印吗？</li>
+<li>[ ] 置顶评论发了吗？</li>
+</ul>
+<footer>GEO 发稿计划 · 2026 年 12 月 · 产品叫法以《04-OmniBoard发稿内容》《03-字字动画发稿内容》为准</footer></main>
+<script>{
+for(const p of document.querySelectorAll('main pre')){const b=document.createElement('button');b.className='cp';b.type='button';b.textContent='复制';p.before(b);
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(p.innerText.trim());b.textContent='已复制'}catch(e){const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='已选中，按 Ctrl/Cmd+C'}setTimeout(()=>b.textContent='复制',2500)})}
+}</script></body></html>

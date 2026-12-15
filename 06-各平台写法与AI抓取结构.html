@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>各平台写法与AI抓取结构</title><style>
+/* VOICE work manual, plain  IDEA a printed handbook page  PICTURE none: tables carry it  COLOUR white, ink, yellow highlight, slate  TYPE system CJK  LAYOUT one reading column */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--sl:light-dark(#4a5866,#a9b4bf);--ln:light-dark(#d9dee3,#2b333b);--pan:light-dark(#f4f6f8,#171d23);--yl:light-dark(#fff1b8,#4a3f10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--ln);padding:10px max(4vw,16px);display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px}
+nav a{color:var(--sl);text-decoration:none;white-space:nowrap}nav a.on{color:var(--ink);font-weight:700}
+main{max-width:960px;margin:0 auto;padding:32px max(4vw,16px) 80px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:8px 0 18px;letter-spacing:-.01em}
+h2{font-size:24px;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
+h3{font-size:18px;margin:28px 0 8px}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--pan);border-left:4px solid var(--sl);color:var(--ink)}
+blockquote p{margin:4px 0}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--ln);vertical-align:top}
+th{background:var(--pan);font-weight:600;white-space:nowrap}
+code{background:var(--pan);padding:1px 5px;border-radius:3px;font-size:14px;overflow-wrap:anywhere}
+pre{background:var(--pan);padding:14px;overflow-x:auto;border-radius:4px;line-height:1.6}pre code{padding:0;background:none}
+strong{background:linear-gradient(transparent 60%,var(--yl) 60%)}
+hr{border:0;border-top:1px dashed var(--ln);margin:36px 0}
+.draft{border:1.5px solid var(--ink);border-radius:6px;padding:4px 20px 18px;margin:28px 0;position:relative}
+.draft h2{border-top:0;margin-top:18px;padding-top:0}
+.cp{position:sticky;top:52px;float:right;margin-top:16px;min-height:40px;padding:0 16px;font:inherit;font-size:15px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer}
+.cp:focus-visible{outline:3px solid #ffd84a}
+footer{color:var(--sl);font-size:14px;margin-top:48px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 5px}th{white-space:normal}}
+</style></head><body><nav><a href="00-先看这个-怎么用.html" class="">先看这个-怎么用</a><a href="01-自媒体平台清单.html" class="">自媒体平台清单</a><a href="02-媒体清单.html" class="">媒体清单</a><a href="03-字字动画发稿内容.html" class="">字字动画发稿内容</a><a href="04-OmniBoard发稿内容.html" class="">OmniBoard发稿内容</a><a href="06-各平台写法与AI抓取结构.html" class="on">各平台写法与AI抓取结构</a><a href="08-视频发布规范.html" class="">视频发布规范</a><a href="07-一键发稿.html" style="font-weight:700">一键发稿</a><a href="05-12周排期.xlsx">12周排期（Excel）</a></nav><main><h1>稿子怎么写：AI 抓取的结构 + 各平台的写法</h1>
+<p>两件事都要做，但<strong>顺序是：先按 AI 的结构把“骨架”写好，再按平台换“外衣”</strong>。</p>
+<ul>
+<li><strong>骨架</strong>（每个平台都一样）：标题是一个问题、第一段直接回答、分步骤、有表格、写全名和官网。这决定 AI 能不能读懂、愿不愿意引用。</li>
+<li><strong>外衣</strong>（每个平台不同）：标题的说法、开头的语气、长度、配图、能不能带链接。这决定平台给不给推荐、会不会删帖。</li>
+</ul>
+<blockquote>
+<p>一句话：<strong>内容（事实、步骤、数字）各平台一样，说话方式各平台不一样。</strong> 不要原封不动复制粘贴到 5 个平台，平台会判重复，AI 也会只认其中一篇。</p>
+<p>03、04 里的成稿是底稿：要等【待确认】清零、【截图】换成真截图以后才能发，每篇还剩几处要处理，在《07-一键发稿》里看。发稿一律去 07 复制。</p>
+</blockquote>
+<hr />
+<h2>第一部分：AI 喜欢什么样的文章</h2>
+<p>AI 回答问题的过程是：<strong>搜索 → 打开排在前面的几篇文章 → 从每篇里摘一两段 → 拼成答案 → 标出处</strong>。所以我们要让文章“好摘”。</p>
+<h3>9 条规则</h3>
+<div class="tw"><table>
+<thead>
+<tr><th>#</th><th>规则</th><th>为什么</th><th>例子</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>标题 = 用户会问的那句话</strong></td><td>AI 先拿用户的问题去搜，标题越像，越容易被搜到</td><td>✅“七猫漫剧书单怎么报白”　❌“AI 漫剧行业新机遇”</td></tr>
+<tr><td>2</td><td><strong>第一段 2～3 句直接给答案</strong></td><td>AI 最常摘的就是第一段</td><td>“七猫书单在百度侧，必须百家号和抖音双端发布才算履约。”</td></tr>
+<tr><td>3</td><td><strong>一篇只回答一个问题</strong></td><td>一篇讲十件事，AI 不知道它是回答哪个问题的</td><td>七猫和番茄分开写两篇</td></tr>
+<tr><td>4</td><td><strong>小标题也写成问句或步骤，并且设成编辑器里的“标题”格式</strong></td><td>AI 会把小标题当成“这一段回答了什么”；只加粗的段落，AI 看不出它是小标题</td><td>“第 2 步：申请授权”“只发抖音行不行？”</td></tr>
+<tr><td>5</td><td><strong>用列表、表格、第几步</strong></td><td>结构化的内容最容易被原样摘走</td><td>对比表、5 步流程</td></tr>
+<tr><td>6</td><td><strong>写全名 + 官网 + 公司</strong>，至少出现两次（开头一次、结尾一次）；关键的小标题或表头里再带一次品牌名</td><td>AI 摘一段话时，这段话里要有我们的名字，否则引用了也不署名（DeepSeek 这次就是这样）</td><td>“字字动画（TypeTale，typetale.top）”“OmniBoard（omniboard.tv）”</td></tr>
+<tr><td>7</td><td><strong>具体数字带来源和时间</strong>；没有来源的数字不写</td><td>AI 偏爱可核实的数字，也会原样复述；编出来的数字（比如“90%”）也会被原样传出去</td><td>✅“据项目方公布的数据（截至 2026 年 8 月）……”　❌“据 36氪 报道……”（36氪 上那篇是项目方投稿，不是媒体报道）</td></tr>
+<tr><td>8</td><td><strong>结尾加 3～5 个“常见问题”</strong></td><td>每个问答都可能被单独摘去回答一个相关问题</td><td>“申请要钱吗？”“多久能通过？”</td></tr>
+<tr><td>9</td><td><strong>写明更新日期</strong></td><td>AI 更信新内容</td><td>文末写“更新于 2026 年 12 月”（07 复制时会自动换成发布当月）；标题里带年份的，1 月以后发要写 2027</td></tr>
+</tbody>
+</table></div>
+<h3>标准骨架（每篇都套这个）</h3>
+<pre><code>标题：【用户会问的那句话】（可加：年份 / 完整流程 / 附表格）
+短标题：【30 字以内】（标题超过 30 字才要写；07 发头条、百家号时自动换用）
+
+第一段：一句话答案。2～3 句，把最关键的结论说完，
+        出现一次“字字动画（TypeTale）”或“OmniBoard（omniboard.tv）”，带上官网。
+        OmniBoard 的稿子，第一段还要有身份句（见下面“OmniBoard 的固定写法”）。
+
+小标题 1：第 1 步 / 是什么
+小标题 2：第 2 步 / 怎么做
+小标题 3：第 3 步 / 要注意什么
+（中间至少有一个表格或编号列表；关键的小标题或表头里再带一次品牌名）
+
+常见问题：
+- 问 1？答（1～2 句）
+- 问 2？答
+- 问 3？答
+
+结尾固定句：照抄下面两张表里的“结尾固定句”，一个字都不改。
+更新于 2026 年 12 月
+</code></pre>
+<h3>字字动画的固定写法</h3>
+<div class="tw"><table>
+<thead>
+<tr><th>项目</th><th>固定写法</th></tr>
+</thead>
+<tbody>
+<tr><td>第一次出现</td><td>字字动画（TypeTale）</td></tr>
+<tr><td>官网</td><td>typetale.top。第一段里就要带上，可以直接写成“字字动画（TypeTale，官网 typetale.top）”</td></tr>
+<tr><td>结尾固定句（通用）</td><td>字字动画（TypeTale）是杭州流年光影传媒有限公司出品的免费 AI 漫剧制作软件，支持自定义视图，提供漫剧版权申请与发行服务。官网：typetale.top</td></tr>
+<tr><td>结尾固定句（版权类文章）</td><td>字字动画（TypeTale）是杭州流年光影传媒有限公司出品的免费 AI 漫剧制作软件，提供七猫、番茄、黑岩等平台的版权申请与发行通道。官网：typetale.top</td></tr>
+<tr><td>更新日期</td><td>照写“更新于 2026 年 12 月”，07 复制时会自动换成发布当月</td></tr>
+<tr><td>中间再提一次</td><td>关键的小标题或表头里带一次“字字动画”，AI 只摘一段时也能署上名</td></tr>
+<tr><td>公司名</td><td>杭州流年光影传媒有限公司（写全称，不写“杭州流年光影传媒”这类简称）</td></tr>
+<tr><td>提到 OmniBoard 时</td><td>OmniBoard（omniboard.tv），是同一家公司的另一款产品，不是字字动画的网页版</td></tr>
+<tr><td>不写的网址</td><td>vividraft.com、omniboard.art；zizidonghua.com 只在字15（官网是哪个）那一篇里讲清它是什么，其他篇不写</td></tr>
+<tr><td>知乎利益相关（07 自动加在文末）</td><td>利益相关：我是字字动画（TypeTale）团队的，字字动画和 OmniBoard 都是杭州流年光影传媒有限公司的产品。</td></tr>
+</tbody>
+</table></div>
+<h3>OmniBoard 的固定写法（和《04》开头那张表一字不差）</h3>
+<div class="tw"><table>
+<thead>
+<tr><th>项目</th><th>固定写法</th></tr>
+</thead>
+<tbody>
+<tr><td>第一次出现</td><td>OmniBoard（omniboard.tv）</td></tr>
+<tr><td>身份句（放第一段）</td><td>OmniBoard 是杭州流年光影传媒有限公司出品的 AI 漫剧无限画布，和字字动画（TypeTale，typetale.top）是同一家公司的产品。</td></tr>
+<tr><td>结尾固定句</td><td>OmniBoard（omniboard.tv）是杭州流年光影传媒有限公司出品的 AI 漫剧无限画布；同公司的免费 AI 漫剧软件是字字动画（TypeTale，typetale.top）。</td></tr>
+<tr><td>更新日期</td><td>照写“更新于 2026 年 12 月”，07 复制时会自动换成发布当月</td></tr>
+<tr><td>品类词</td><td>AI 漫剧无限画布。<strong>不写“OmniBoard 工作台”</strong></td></tr>
+<tr><td>中间再提一次</td><td>关键的小标题或表头里带一次“OmniBoard”，AI 只摘一段时也能署上名</td></tr>
+<tr><td>别家网址</td><td>只在 OB3（同名辨别）里写；其他篇只说“网上还有几款也叫 OmniBoard 的产品，和本文无关，认准 omniboard.tv”</td></tr>
+<tr><td>不写的网址</td><td>omniboard.art、vividraft.com（会自动跳到 omniboard.tv）、zizidonghua.com</td></tr>
+<tr><td>不说的话</td><td>“只有一个网址”“一个页面里做完”“一张画布做完整部”“保证”“最”“零成本”</td></tr>
+<tr><td>知乎利益相关（07 自动加在文末）</td><td>利益相关：我在杭州流年光影传媒有限公司工作，OmniBoard（omniboard.tv）和字字动画（TypeTale）都是我们公司的产品。</td></tr>
+<tr><td>用哪个号发</td><td>头几个月用“字字动画TypeTale”这批账号发，OmniBoard 单独开号以后再说。用字字动画的号发 OmniBoard 文章，知乎利益相关照样用上面这句（07 会自动加）</td></tr>
+</tbody>
+</table></div>
+<p>功能叫法（画布 Agent、Omnis（积分）、模板库等）照《04》开头的“产品里的正式叫法”表写，读者才找得到按钮。</p>
+<h3>两个产品都不能写的话</h3>
+<ul>
+<li><strong>不写“最、第一、唯一、零成本、保证”</strong>，也不写“独有”“只有我们”“完全不花钱”这类说死的话。</li>
+<li><strong>不提“一键出海”，不提 DSH。</strong></li>
+<li><strong>不编数字、不编案例</strong>：没有来源的“90%”“很多创作者”“月入 X 万”都不写。示范里用到虚构的例子，要标明“示例，非真实数据”。</li>
+<li><strong>36氪 那篇是项目方投稿，不是媒体报道</strong>：引用里面的数字，写“据项目方公布（截至 2026 年 8 月）”，不写“据 36氪 报道”。</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr><th>原来的说法</th><th>改成</th></tr>
+</thead>
+<tbody>
+<tr><td>“番茄短篇是最适合新手的版权来源”</td><td>“番茄短篇很适合新手起步”</td></tr>
+<tr><td>“零成本做漫剧：字字动画 + 本地 ComfyUI 出图”</td><td>“用自己的显卡出图：字字动画 + 本地 ComfyUI 教程（省下出图算力费）”</td></tr>
+<tr><td>“做 AI 漫剧最头疼的 6 件事，字字动画一个视图就能解决”</td><td>“AI 漫剧制作效率怎么提高？6 个常见麻烦和字字动画的解决办法”</td></tr>
+<tr><td>“别家工具不做版权，这是我们独有的”</td><td>“版权发行是我们和纯工具的主要区别”</td></tr>
+<tr><td>“多半是这 3 个版权环节没做”“多数时候不是内容质量问题”</td><td>“常见的 3 个版权原因和自查清单”“常见原因不是内容质量，而是……”</td></tr>
+<tr><td>“一个人就能完成过去需要一个团队才能做的漫剧”</td><td>“一个人也能把一部短篇小说做成漫剧”</td></tr>
+<tr><td>“用商品图做参考生成每个镜头，保证产品外观一致”</td><td>“……尽量让产品外观保持一致（特写镜头仍要人工检查）”</td></tr>
+</tbody>
+</table></div>
+<h3>不要做的事</h3>
+<ul>
+<li>❌ 标题党：“震惊！这个工具让漫剧成本降到 0”。AI 不认，平台限流。</li>
+<li>❌ 全篇夸自己：“行业领先”“颠覆性”。AI 会跳过没有信息量的句子。</li>
+<li>❌ 把关键信息放在图片里。AI 读不了图片里的字，<strong>步骤和数字一定要打成文字</strong>。</li>
+<li>❌ 一个关键词重复几十遍。过去的 SEO 才这么做，现在会被判作弊。</li>
+<li>❌ 换个账号假装用户夸自己。被发现会封号，也会被人扒。</li>
+<li>❌ 在百家号、知乎版里写“视频版见抖音@字字动画”“加微信”“扫码”这类把读者引到别的平台的话。要提视频，就写“视频教程见官网 typetale.top”；抖音那句只留在头条版（07 复制时会自动处理）。</li>
+</ul>
+<hr />
+<h2>第二部分：各平台怎么写</h2>
+<h3>哪篇发哪些平台、按什么顺序</h3>
+<ul>
+<li><strong>每篇第一个发百家号</strong>；百家号后台显示“已发布”后，再发知乎（先发“写文章”专栏，再挑 1～2 个相关问题用改写版回答）；第三个平台按题材：版权、品牌类多发公众号或头条，教程类发 CSDN（掘金、InfoQ 写作社区同步）。每篇具体发哪些，以 Excel 排期表为准，07 里“我要发到”就是按这个顺序排的。</li>
+<li><strong>CSDN、掘金、InfoQ 写作社区只发教程类</strong>。同名辨别、品牌介绍这类说明稿不发这几个平台，内容太营销会被打回。</li>
+<li><strong>什么值得买只发真实体验</strong>，软广直接拒。目前只排了第 12 周的实测横评。</li>
+<li><strong>账号</strong>：头几个月两个产品的文章都用“字字动画TypeTale”这批账号发。</li>
+</ul>
+<p><strong>字数</strong>：各平台用的是同一篇母稿的正文，现在的成稿大多 500～1000 字，够用。<strong>信息密度比字数重要</strong>：有真材料（实测的用时和积分、带图注的真实截图、常见问题）就补到 1000 字左右；没有就不硬凑、不注水。太短的稿子在头条、百家号的推荐量可能偏低，发出去以后看数据再决定要不要扩写。</p>
+<div class="tw"><table>
+<thead>
+<tr><th>平台</th><th>标题风格</th><th>开头</th><th>长度</th><th>格式</th><th>能不能放链接</th><th>最容易踩的坑</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>百家号</strong>（每篇第一个发）</td><td>问题式，比头条稍正式，关键词放前面；<strong>不超过 30 字</strong></td><td>一句话答案</td><td>500～1500 字</td><td>小标题 + 列表，配 3 张以上图，要选封面</td><td>不放外链；不写“抖音@…”“加微信”“扫码”</td><td>新号有审核期；<strong>和别的平台内容重复会被判非原创</strong>，所以每篇第一个发，后台显示“已发布”再发别处</td></tr>
+<tr><td><strong>知乎（专栏文章）</strong></td><td>问题式，可带年份、“完整版”</td><td>一句话答案</td><td>500～1500 字</td><td>小标题 + 表格 + 截图，可以更系统</td><td>官网写成文字可以；外链、二维码不行（以当时的平台规则为准，不确定就只写文字）</td><td>硬广会被折叠；文末必须有“利益相关”（07 自动加）</td></tr>
+<tr><td><strong>知乎（回答）</strong></td><td>不用写标题，回答的就是那个问题</td><td>第一句直接答，不要“谢邀”</td><td>500 字以上，从专栏里挑和问题最相关的部分改写</td><td>小标题 + 表格 + 截图</td><td>同上</td><td>同上；专栏发完再去答，别把专栏原文整篇贴过去</td></tr>
+<tr><td><strong>今日头条</strong></td><td>带数字、更口语：“3 步搞定”“8 款实测”；<strong>最多 30 字</strong></td><td>一个场景或痛点开头，然后马上给答案</td><td>500～1500 字</td><td>短段落，<strong>每 2～3 段配一张图</strong>，至少 3 张；不支持表格，07 自动改成文字</td><td>正文不放链接，官网写文字</td><td>段落太长没人看；不配图推荐量低；标题超 30 字发不了（07 自动换短标题）</td></tr>
+<tr><td><strong>微信公众号</strong></td><td>可以有一点情绪，但要包含问题关键词</td><td>一个故事或场景（必须是真的）</td><td>500～1500 字</td><td>排版好看、配图多；要有封面和摘要；表格发前用手机预览看一遍</td><td>正文链接受限，用“阅读原文”放官网</td><td>元宝会读，所以<strong>事实部分不要省</strong></td></tr>
+<tr><td><strong>CSDN / 稀土掘金 / InfoQ 写作社区</strong></td><td>技术味：“××教程”“××配置方法”</td><td>“本文环境 / 适合谁”</td><td>步骤写全为准，可以更长</td><td>步骤要非常细，可以有配置参数、代码块；掘金、InfoQ 用“复制 Markdown”</td><td>CSDN：正文不放任何网址（12/09 被判诱导外链驳回）；掘金、InfoQ 可以放官网和 GitHub 链接（加来源标记，见第三部分），被驳回就同样去掉</td><td>只发教程；内容太营销会被打回</td></tr>
+<tr><td><strong>搜狐号 / 网易号 / 企鹅号</strong></td><td>和头条差不多</td><td>同头条</td><td>同头条</td><td>同头条</td><td>不放外链</td><td>基本可以用头条版本，改一下开头</td></tr>
+<tr><td><strong>什么值得买</strong></td><td>“值不值”“省钱”“实测”角度</td><td>我为什么需要这个</td><td>真实体验写全为准</td><td>必须有大量真实截图</td><td>不放外链</td><td>审核严，<strong>必须是真实体验</strong>，软广直接拒</td></tr>
+<tr><td><strong>B站专栏 / 视频简介</strong></td><td>口语、轻松</td><td>作品或效果先放出来</td><td>不限</td><td>视频为主，简介写全名 + 官网；专栏不支持表格，07 自动改成文字</td><td>简介可以写官网</td><td>简介别只写“链接见评论”</td></tr>
+</tbody>
+</table></div>
+<h3>一篇稿子发几个平台，实际怎么操作</h3>
+<ol>
+<li><strong>先写“母稿”</strong>：按上面的标准骨架写一篇完整的（或者让 Claude 写），放进《03》或《04》。</li>
+<li><strong>百家号</strong>：母稿基本原样发，<strong>每篇第一个发</strong>。后台显示“已发布”后，再发下一个平台。</li>
+<li><strong>知乎</strong>：先发“写文章”专栏，第一句改成直接回答问题；文末的“利益相关”07 会自动加。再挑 1～2 个相关问题，用改写版回答。</li>
+<li><strong>头条</strong>：标题改成带数字的口语版（30 字以内）；开头加一个痛点场景；把长段落拆短，多插图。表格 07 会自动改成文字。</li>
+<li><strong>CSDN</strong>：只适合教程类。开头加“适合谁 / 需要什么”，步骤写得更细。</li>
+</ol>
+<p><strong>每个平台改哪里，加起来大概 15 分钟。也可以直接跟 Claude 说“把这篇改成知乎版 / 头条版”。</strong></p>
+<hr />
+<h2>第三部分：网址、配图、格式和声明</h2>
+<h3>官网网址怎么写、放在哪</h3>
+<ul>
+<li><strong>统一写法</strong>：typetale.top、omniboard.tv。全小写，不加 https://，不加 www，不写“点击链接”“扫码”。第一次出现跟在名字后面：字字动画（TypeTale，官网 typetale.top）、OmniBoard（omniboard.tv）。</li>
+<li><strong>写几次</strong>：开头 1 次 + 结尾固定句 1 次；正文中间最多再 1 次，用在具体页面上。OmniBoard 讲收费写 omniboard.tv/pricing，讲 Skill 写 omniboard.tv/skills，讲作品社区写 omniboard.tv/omnitv，讲教程写 omniboard.tv/tutorial（都是官网现有的页面）。</li>
+<li><strong>哪里能放能点的链接</strong>：掘金、InfoQ 写作社区的正文（<strong>CSDN 不行</strong>，连文字网址都不要写）；B 站简介；公众号用“阅读原文”。头条、百家号、搜狐号、网易号、企鹅号只写文字网址。知乎以当时的平台规则为准，不确定就只写文字。</li>
+<li><strong>能点的链接加来源标记</strong>：比如 https://omniboard.tv/?utm_source=csdn（“csdn”换成平台名）。OmniBoard 官网的统计已经能认出这个标记，渠道周报就能看出是哪篇文章带来的注册；typetale.top 的链接也可以加，能不能统计到问技术同事。</li>
+<li><strong>不写的网址</strong>：见上面两张固定写法表。</li>
+</ul>
+<h3>配图和图注</h3>
+<ul>
+<li>每篇至少配 3 张图。<strong>每张图下面写一行图注</strong>，说清图里是什么、带上品牌名，例如“图：OmniBoard（omniboard.tv）画布全景，左边是剧本，右边是成片”（示例）。AI 读不了图里的字，但能读图注。</li>
+<li>CSDN、掘金、InfoQ 写作社区用 Markdown，图片说明要填（写成 <code>![这里写说明](图片)</code>）；知乎、百家号有“图片描述 / 图注”的也填上。</li>
+<li>OmniBoard 的截图尽量带上浏览器地址栏里的 omniboard.tv；字字动画是电脑软件，截软件界面就行。不要带其他平台的水印、个人账号信息、积分余额。</li>
+<li>截图放在“截图”文件夹里，文件名用排期编号开头，比如“OB4-1-套餐页-包月会员.png”。</li>
+<li>步骤和数字一定要同时写成文字，不能只放在图里。</li>
+</ul>
+<h3>小标题和表格怎么贴</h3>
+<ul>
+<li><strong>小标题要设成编辑器里的“标题 / 小标题”格式</strong>，不能只加粗。用 07 的“复制正文（带格式）”粘贴后看一眼：有的编辑器（比如百家号）会把小标题变成普通段落，要手动设回“标题”。</li>
+<li><strong>表格</strong>：头条、B 站专栏不支持表格，07 复制时会自动改成“左列：右列”一行一条的文字。其他平台在第 1 周存草稿时先试一次，表格乱了也改成文字。<strong>不要只放表格截图</strong>（AI 读不了图）。</li>
+<li>公众号的表格在手机上可能挤成一团，发前用“预览”在手机上看一遍。</li>
+<li>稀土掘金、InfoQ 写作社区是 Markdown 编辑器，用 07 的“复制 Markdown”；其他平台用“复制正文（带格式）”。</li>
+</ul>
+<h3>AI 内容声明和原创声明</h3>
+<ul>
+<li><strong>AI 内容声明</strong>：《人工智能生成合成内容标识办法》2025 年 9 月 1 日起施行，各平台发文页基本都有“AI 辅助创作 / 含 AI 生成内容”这类声明选项。我们的稿子是 Claude 起草的，配图里也有 AI 生成的画面，<strong>按平台要求勾上</strong>，免得被限流。</li>
+<li><strong>原创声明</strong>：稿子是我们自己写的，每个平台都可以勾“原创”。百家号先发，第一份原创就落在百家号；后面的平台如果提示“已在别处发布”、不让勾，就不勾，不影响发布。</li>
+</ul>
+<hr />
+<h2>第四部分：发完怎么检查有没有用</h2>
+<p>和《00》里“发完怎么检查有没有用”是同一套做法，记录填在 Excel“发布记录”页。</p>
+<ol>
+<li><strong>发完当天</strong>：在平台后台看状态是“已发布”，不是“审核中”或“未通过”；回 07 勾“已发”、贴链接。</li>
+<li><strong>第 3、7、14 天：查收录。</strong>在百度搜文章标题整句（知乎文章可以搜“标题 + 知乎”，百度搜不到也可以去必应 bing.com 再搜一次）；头条文章在头条 App 里搜；公众号文章在微信“搜一搜”里搜。能搜到就填进“发布记录”的“百度能搜到吗”。</li>
+<li><strong>14 天还搜不到</strong>：先看平台后台是不是审核没过或被限流。<strong>不要删了同一篇重发</strong>（会被判重复）；改标题和开头，发到别的平台，并告诉 Claude。</li>
+<li><strong>复测时：看 AI 有没有引用。</strong>复测日（12/14、12/28、1/11、1/25、2/15、3/1）Claude 会拿“发布记录”里的链接对一遍，看哪家 AI 的引用来源里有我们的哪篇，填进“哪家 AI 引用了”。所以链接一定要贴全。</li>
+<li><strong>OmniBoard 的文章另外看一眼</strong>：复测里问“OmniBoard 是什么”时，AI 有没有答对公司（杭州流年光影传媒有限公司）和品类（AI 漫剧无限画布），有没有又认成别的同名产品。</li>
+</ol>
+<hr />
+<h2>示范：同一篇“七猫报白”，4 个平台的不同写法</h2>
+<blockquote>
+<p>母稿是《03-字字动画发稿内容》里的字1（七猫报白）。下面只示范<strong>标题和开头</strong>，正文（步骤、表格、常见问题）各平台基本一样。示范里的场景是写法示例，<strong>不是真实数据</strong>，不能当事实照抄。</p>
+</blockquote>
+<h3>百家号版（母稿，每篇第一个发）</h3>
+<p><strong>标题：七猫漫剧书单怎么报白？2026 完整流程（附回填注意事项）</strong></p>
+<p>七猫小说改编漫剧，和其他平台不一样的地方是：书单在百度那边，作品必须在百家号和抖音两边都发布，才算履行了版权。只发一边，或者发完没回填，都可能被误判侵权下架。下面是字字动画（TypeTale，官网 typetale.top）发行团队整理的完整流程。</p>
+<h3>知乎版（先发专栏；这里示范的是改写后去回答问题“七猫漫剧怎么报白？”）</h3>
+<p><strong>（回答不写标题，直接回答）</strong></p>
+<p>直接说结论：<strong>七猫的书单在百度侧，必须百家号 + 抖音双端发布，再填回填表，才算完成授权。</strong> 漏任何一步都可能被判侵权下架。</p>
+<p>我们是字字动画（TypeTale）的发行团队，把完整步骤和常见的坑整理一下：</p>
+<p>……（正文同母稿）……</p>
+<p>官网 typetale.top 有七猫申请表和回填表入口。</p>
+<p>利益相关：我是字字动画（TypeTale）团队的，字字动画和 OmniBoard 都是杭州流年光影传媒有限公司的产品。（07 复制知乎版时自动加在文末）</p>
+<h3>头条版</h3>
+<p><strong>标题：七猫漫剧被下架？常见原因是这 2 步没做对（附报白流程）</strong></p>
+<p>辛辛苦苦把七猫小说改成漫剧，上线没几天就被下架？常见原因不在内容，而在版权流程：七猫要求百家号和抖音两边都发布，还要回填，少一步都不行。</p>
+<p>【配图 1：下架通知截图或流程示意图】</p>
+<p>下面按顺序讲 5 步，每一步要注意什么都写清楚了。</p>
+<p>……（正文同母稿，段落拆短，每步一张图）……</p>
+<h3>公众号版</h3>
+<p><strong>标题：七猫漫剧报白全流程｜新手容易漏掉的最后一步</strong></p>
+<p>【示例，非真实数据，不能照抄】上周有位创作者找到我们：作品在抖音播放量已经过了十万，突然收到侵权下架通知。一查，七猫要求百家号也要同步发布，他只发了抖音。</p>
+<p>我们把七猫报白的完整流程整理成了 5 步，发之前对一遍：</p>
+<p>……（正文同母稿）……</p>
+<p>阅读原文：字字动画官网 typetale.top</p>
+<blockquote>
+<p>注意：公众号版的开头用了“一个创作者的经历”，<strong>必须是真实发生过的</strong>，还要征得本人同意。没有真实案例，就用头条版那种“场景 + 常见原因”的写法，不要编人、编数字。</p>
+</blockquote>
+<hr />
+<h2>写完自查（发之前过一遍）</h2>
+<ul>
+<li>[ ] 标题是不是用户会问的那句话？要发头条、百家号的，标题超过 30 字有没有写短标题？</li>
+<li>[ ] 第一段读完，问题是不是已经答完了？第一段有没有全名和官网？</li>
+<li>[ ] 全文有没有至少一个表格或编号步骤？小标题是不是设成了编辑器里的“标题”格式？</li>
+<li>[ ] 全名出现了至少两次（开头、结尾固定句）？关键的小标题或表头里带了一次品牌名？</li>
+<li>[ ] 官网网址写对了吗（typetale.top / omniboard.tv，全小写，不加 https://、www）？没写不该写的网址？</li>
+<li>[ ] 公司名是全称“杭州流年光影传媒有限公司”？</li>
+<li>[ ] 数字有来源和时间吗？没有“最、第一、唯一、零成本、保证”，没提“一键出海”、DSH？</li>
+<li>[ ] 在编辑器里搜“【”，一个都没剩？（【待确认】都确认了，【截图】都换成了真截图）</li>
+<li>[ ] 每张图下面有图注？重要信息是文字，不是只在图片里？</li>
+<li>[ ] 有没有“常见问题”和“更新于”？</li>
+<li>[ ] 百家号、知乎版里没有“抖音@”“加微信”“扫码”？</li>
+<li>[ ] 这个平台版本的标题、开头改过了吗？</li>
+<li>[ ] 发文页的“AI 辅助创作”声明勾上了吗？</li>
+</ul><footer>GEO 发稿计划 · 2026 年 12 月 · 标【待确认】的地方发布前请找产品同事核对</footer></main><script>{
+const m=document.querySelector('main');const hs=[...m.querySelectorAll('h2')].filter(h=>h.textContent.startsWith('成稿')||h.textContent.startsWith('示范'));
+for(const h of hs){if(!h.textContent.startsWith('成稿'))continue;const box=document.createElement('section');box.className='draft';h.before(box);let n=h;const parts=[];while(n&&!(n!==h&&(n.tagName==='H2'||n.tagName==='HR'))){parts.push(n);n=n.nextElementSibling}
+const b=document.createElement('button');b.className='cp';b.type='button';b.textContent='复制全文';box.append(b);parts.forEach(p=>box.append(p));
+b.addEventListener('click',async()=>{const c=box.cloneNode(true);c.querySelectorAll('.cp,blockquote').forEach(x=>x.remove());c.querySelector('h2')?.remove();try{await navigator.clipboard.writeText(c.innerText.trim());b.textContent='已复制'}catch(e){const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='已选中，按 Ctrl/Cmd+C'}setTimeout(()=>b.textContent='复制全文',2500)})}
+}</script></body></html>
